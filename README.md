@@ -36,6 +36,7 @@ dsa-practice/
 | # | Problem | Difficulty | Pattern | Solution | Status |
 |---|---------|------------|---------|----------|--------|
 | 1 | [Two Sum](https://leetcode.com/problems/two-sum/) | Easy | Hash Map | [py](problem-solving/hashing/0001-two-sum.py) | 🔧 |
+| 3 | [Longest Substring Without Repeating Characters](https://leetcode.com/problems/longest-substring-without-repeating-characters/) | Medium | Sliding Window | [py](problem-solving/sliding-window/0003-longest-substring-without-repeating-characters.py) | ✅ |
 | 11 | [Container With Most Water](https://leetcode.com/problems/container-with-most-water/) | Medium | Two Pointers | [py](problem-solving/two-pointers/0011-container-with-most-water.py) | ✅ |
 | 12 | [Integer to Roman](https://leetcode.com/problems/integer-to-roman/) | Medium | Hash Map / Greedy | [py](problem-solving/hashing/0012-integer-to-roman.py) | 🚧 |
 | 13 | [Roman to Integer](https://leetcode.com/problems/roman-to-integer/) | Easy | Hash Map | [py](problem-solving/hashing/0013-roman-to-integer.py) | ✅ |
