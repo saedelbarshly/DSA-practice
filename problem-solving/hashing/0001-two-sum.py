@@ -16,7 +16,7 @@ def twoSum(nums, target):
     #         if nums[i] + nums[j] == target:
     #             return [i, j]
     seen = {}
-    for i, num in enumerate(num):
+    for i, num in enumerate(nums):
         complement = target - num
 
         if complement in seen:

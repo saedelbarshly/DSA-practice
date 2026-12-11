@@ -27,7 +27,7 @@ def removeDuplicates(numbers):
         if numbers[i] == numbers[write - 2]:
             continue
         else:
-            numbers[write] = numbers[i]
+            # numbers[write] = numbers[i]
             write += 1
 
     return write

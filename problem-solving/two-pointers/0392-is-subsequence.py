@@ -14,10 +14,16 @@ def isSubsequence(s, t):
     for i in range(len(t)):
         if pointerS < len(s) and s[pointerS] == t[i]:
             pointerS += 1
-    print(pointerS)
+    return pointerS == len(s)
 
 
 if __name__ == "__main__":
-    s = "abc"
-    t = "ahbgdc"
-    print(isSubsequence(s=s, t=t))
+    tests = [
+        ("abc", "ahbgdc", True),
+        ("axc", "ahbgdc", False),
+        ("", "ahbgdc", True),   # empty s is always a subsequence
+        ("abc", "", False),
+        ("aaa", "aa", False),
+    ]
+    for s, t, expected in tests:
+        print(repr(s), repr(t), isSubsequence(s=s, t=t), "expected", expected)
