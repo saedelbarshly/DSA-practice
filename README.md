@@ -11,7 +11,8 @@ dsa-practice/
     ├── hashing/
     ├── sliding-window/
     ├── binary-search/
-    └── arrays-and-strings/
+    ├── arrays-and-strings/
+    └── interview-questions/   # questions I got in real interviews
 ```
 
 **Status:** ✅ solved · 🔧 needs fix · 🚧 in progress
@@ -30,6 +31,9 @@ dsa-practice/
 |-----------|------|------|--------|
 | Linear Search | [searching.py](algorithms/searching.py) | O(n) | ✅ |
 | Binary Search | [searching.py](algorithms/searching.py) | O(log n) | ✅ |
+| Bubble Sort | [sorting.py](algorithms/sorting.py) | O(n²) | ✅ |
+| Selection Sort | [sorting.py](algorithms/sorting.py) | O(n²) | ✅ |
+| Insertion Sort | [sorting.py](algorithms/sorting.py) | O(n²) | ✅ |
 
 ## Problem Solving
 
@@ -55,6 +59,16 @@ dsa-practice/
 | - | Count Affordable Pairs | Medium | Two Pointers | [py](problem-solving/two-pointers/count-affordable-pairs.py) | ✅ |
 | - | Search Suggestions | Medium | Sorting + Prefix | [py](problem-solving/arrays-and-strings/search-suggestions.py) | 🔧 |
 | - | Bigger Than Previous Average | Easy | Prefix Sum | [py](problem-solving/arrays-and-strings/bigger-than-previous-average.py) | ✅ |
+
+## Interview Questions
+
+Questions I was asked in real interviews.
+
+| Problem | Difficulty | Pattern | Solution | Status |
+|---------|------------|---------|----------|--------|
+| Chunk List With Padding | Easy | Arrays | [py](problem-solving/interview-questions/chunk-list-with-padding.py) | ✅ |
+| Flatten Nested List | Easy | Recursion | [py](problem-solving/interview-questions/flatten-nested-list.py) | ✅ |
+| Move Zeroes To The End | Easy | Two Pointers | [py](problem-solving/interview-questions/move-zeroes.py) | ✅ |
 
 ---
 
